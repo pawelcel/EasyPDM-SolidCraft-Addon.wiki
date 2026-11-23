@@ -1,0 +1,23 @@
+# Upload and Download
+
+## First upload
+
+Open a design and **Plugins → EasyPDM → Upload** (or the **Upload** button on the ribbon) →
+**Run**. The browser opens EasyPDM with the form for a new item; save it there, and the companion
+uploads the design. From then on the design knows its item, and SolidCraft's part number and
+revision show EasyPDM's record name and revision; the next Upload goes straight to it.
+
+## Every day
+
+- **Upload** — the design goes up as `<record name>.<revision>.sc`, with a STEP, a preview (its
+  background cut out, as FreeCAD's previews are) and the mass. A design that links other designs (Insert Design) is an assembly: each linked design
+  goes up first as an item of its own, then the assembly with SolidCraft's quantities as its BOM.
+  A released item gets a new revision only with a comment (the **Comment** field of the Upload
+  form).
+- **Download** — pick the item in the browser; it lands in `Documents/EasyPDM/designs`, with
+  its linked designs for an assembly, and opens in SolidCraft.
+- **Log in / Log out** — the same as [Installation](Installation), step 2, from SolidCraft.
+
+Progress shows in the browser's transfer panel, file by file.
+
+If a command seems to do nothing: [Troubleshooting](Troubleshooting).

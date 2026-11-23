@@ -1,0 +1,15 @@
+# Troubleshooting
+
+| What you see | Why, and what to do |
+|---|---|
+| Upload's **Run** is greyed out, *permissions not granted: file* | The plugin was installed without file access or the outbox folder: remove it and install again ([Installation](Installation), step 4). |
+| Run works, but nothing happens in the browser | The companion is not running: start `./easypdm-companion watch` ([Installation](Installation), step 5). |
+| The companion says *Not logged in* | [Installation](Installation), step 2 again. |
+| A download is saved but does not open | [Installation](Installation), step 6. |
+| The browser tab does not come to the front | The companion normally brings it forward; when the desktop does not allow it, the request still waits in the EasyPDM tab already open — switch to it. |
+
+Requests are files: every action leaves `<id>.request.json` in the outbox and, once handled,
+`<id>.result.json` beside it with what happened.
+
+Not there yet: SolidCraft has no drawing workspace, so there is no title block or drawing PDF for
+it.
