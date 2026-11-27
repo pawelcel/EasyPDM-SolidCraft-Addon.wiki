@@ -3,6 +3,8 @@
 | What you see | Why, and what to do |
 |---|---|
 | Upload's **Run** is greyed out, *permissions not granted: file* | The plugin was installed without file access or the outbox folder: remove it and install again ([Installation](Installation), step 4). |
+| *permission denied: read entry may not use the host import write-file* | A plugin older than 0.9.1 in a newer SolidCraft, which no longer lets read-only commands write files: update the companion to 0.9.1 or later, run `setup-solidcraft` again and install the new plugin ([Installation](Installation), steps 3 and 4). |
+| Can't find the commands | In current SolidCraft they are buttons on the **Model** ribbon, in the **Plugins** group at its right end, not a Plugins menu. |
 | Run works, but nothing happens in the browser | The companion is not running: start `./easypdm-companion watch` ([Installation](Installation), step 5). |
 | The companion says *Not logged in* | [Installation](Installation), step 2 again. |
 | A download is saved but does not open | [Installation](Installation), step 6. |

@@ -2,7 +2,8 @@
 
 ## First upload
 
-Open a design and **Plugins → EasyPDM → Upload** (or the **Upload** button on the ribbon) →
+Open a design and click **Upload** in the **Plugins** group of the **Model** ribbon (up to
+SolidCraft 0.43 also **Plugins → EasyPDM → Upload**) →
 **Run**. The browser opens EasyPDM with the form for a new item; save it there, and the companion
 uploads the design. From then on the design knows its item, and SolidCraft's part number and
 revision show EasyPDM's record name and revision; the next Upload goes straight to it.

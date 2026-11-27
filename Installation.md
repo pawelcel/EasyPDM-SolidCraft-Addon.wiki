@@ -44,7 +44,8 @@ folder filled in, and creates that folder.
 
 ### 4. Install the plugin in SolidCraft
 
-In SolidCraft: **Plugins → Install plugin…**, pick `Documents/EasyPDM/easypdm-solidcraft.zip`.
+In SolidCraft: **Preferences** (the gear icon, top right) **→ Plugins → Install plugin…**, pick
+`Documents/EasyPDM/easypdm-solidcraft.zip`.
 The install dialog lists what the plugin asks for:
 
 - tick **Reading and writing files**,
