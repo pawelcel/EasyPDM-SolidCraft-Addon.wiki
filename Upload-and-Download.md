@@ -17,8 +17,14 @@ revision show EasyPDM's record name and revision; the next Upload goes straight 
   goes up first as an item of its own, then the assembly with SolidCraft's quantities as its BOM.
   A released item gets a new revision only with a comment (the **Comment** field of the Upload
   form).
-- **Download** — pick the item in the browser; it lands in `Documents/EasyPDM/designs`, with
+- **Download** — pick the item in the browser; it lands in the download folder (below), with
   its linked designs for an assembly, and opens in SolidCraft.
+- **Folder** — chooses the download folder, once: type it or use **Browse…**, then **Run**. The
+  companion keeps it, and every Download goes there without asking. Until one is chosen,
+  downloads go to `Documents/EasyPDM/designs`. With the Flatpak build of SolidCraft the folder
+  has to be inside `Documents`, the only folder that SolidCraft can see; a folder elsewhere is
+  refused with that reason. If the chosen folder disappears (a removed or unmounted drive),
+  Download says so before the browser opens; choose another with Folder.
 - **Log in / Log out** — the same as [Installation](Installation), step 2, from SolidCraft.
 
 Progress shows in the browser's transfer panel, file by file.

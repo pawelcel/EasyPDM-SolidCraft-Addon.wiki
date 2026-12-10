@@ -2,6 +2,8 @@
 
 | What you see | Why, and what to do |
 |---|---|
+| *the SolidCraft Flatpak sees only the Documents folder* after **Folder** | The Flatpak build of SolidCraft can open designs only inside `Documents`: choose a folder there. |
+| No **Folder** button next to Download | The plugin installed in SolidCraft is older than 26.12.10: run `setup-solidcraft` again and install the new plugin ([Installation](Installation), steps 3 and 4). |
 | Upload's **Run** is greyed out, *permissions not granted: file* | The plugin was installed without file access or the outbox folder: remove it and install again ([Installation](Installation), step 4). |
 | *permission denied: read entry may not use the host import write-file* | A plugin older than 0.9.1 in a newer SolidCraft, which no longer lets read-only commands write files: update the companion to 0.9.1 or later, run `setup-solidcraft` again and install the new plugin ([Installation](Installation), steps 3 and 4). |
 | *Preview: … permission denied* in a command's dialog | SolidCraft previews a command with its **Preview** box ticked; a preview runs without the plugin's folder and command-group grants, so this is expected. **Run** works; untick **Preview** to hide the message. |

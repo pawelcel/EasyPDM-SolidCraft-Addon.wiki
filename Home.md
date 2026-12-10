@@ -1,7 +1,7 @@
 # EasyPDM for SolidCraft
 
 EasyPDM in [SolidCraft](https://github.com/tangency-labs/solidcraft): **Upload**, **Download**,
-**Log in** and **Log out** as buttons on the **Model** ribbon, in its **Plugins** group (SolidCraft
+**Folder**, **Log in** and **Log out** as buttons on the **Model** ribbon, in its **Plugins** group (SolidCraft
 up to 0.43 also lists them under **Plugins → EasyPDM**), to send the
 design you work on to an [EasyPDM](https://github.com/pawelcel/EasyPDM) server and fetch designs
 from it.
