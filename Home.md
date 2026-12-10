@@ -6,7 +6,7 @@ up to 0.43 also lists them under **Plugins → EasyPDM**), to send the
 design you work on to an [EasyPDM](https://github.com/pawelcel/EasyPDM) server and fetch designs
 from it.
 
-![SolidCraft's Model ribbon with EasyPDM's Upload, Download, Log in and Log out in its Plugins group](images/solidcraft-plugins-ribbon.png)
+![SolidCraft's Model ribbon with EasyPDM's Upload, Download, Folder, Log in and Log out in its Plugins group](images/solidcraft-plugins-ribbon.png)
 
 ## How it works
 

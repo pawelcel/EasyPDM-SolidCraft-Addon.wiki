@@ -25,6 +25,8 @@ revision show EasyPDM's record name and revision; the next Upload goes straight 
   has to be inside `Documents`, the only folder that SolidCraft can see; a folder elsewhere is
   refused with that reason. If the chosen folder disappears (a removed or unmounted drive),
   Download says so before the browser opens; choose another with Folder.
+
+  ![The Folder command's form in SolidCraft, with Browse…](images/solidcraft-folder.png)
 - **Log in / Log out** — the same as [Installation](Installation), step 2, from SolidCraft.
 
 Progress shows in the browser's transfer panel, file by file.
