@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Upload and Download](Upload-and-Download)
+- [Drawings](Drawings)
 - [Troubleshooting](Troubleshooting)
 
 **Elsewhere**

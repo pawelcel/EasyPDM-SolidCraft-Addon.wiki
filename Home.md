@@ -20,7 +20,8 @@ picking items. Without the companion running, the menu entries do nothing visibl
 
 1. [Installation](Installation): unpack the companion, sign it in, install the plugin, autostart
 2. [Upload and Download](Upload-and-Download): the first upload, assemblies, new revisions, downloads
-3. [Troubleshooting](Troubleshooting): when a menu entry seems to do nothing
+3. [Drawings](Drawings): EasyPDM's title block on SolidCraft drawings, filled in from the item, and the drawing PDF
+4. [Troubleshooting](Troubleshooting): when a menu entry seems to do nothing
 
 Needs SolidCraft 0.43 or later and an EasyPDM 0.9 server or later. How EasyPDM itself works
 (projects, statuses, revisions, the BOM) is on the [EasyPDM wiki](https://github.com/pawelcel/EasyPDM/wiki).
