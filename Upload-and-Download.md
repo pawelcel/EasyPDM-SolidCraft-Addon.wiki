@@ -30,3 +30,10 @@ revision show EasyPDM's record name and revision; the next Upload goes straight 
 Progress shows in the browser's transfer panel, file by file.
 
 If a command seems to do nothing: [Troubleshooting](Troubleshooting).
+
+## Report a problem
+
+**Report a problem** opens the design's item in the browser with EasyPDM's report form on it: say what is
+wrong and add a photo or a file. What happens next is in
+[Report a problem](https://github.com/pawelcel/EasyPDM/wiki/Using-EasyPDM#report-a-problem) on the
+EasyPDM wiki. Needs EasyPDM 26.12.18 and the 26.12.18 plugin and companion.
