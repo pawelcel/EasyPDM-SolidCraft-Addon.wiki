@@ -29,7 +29,8 @@ commands below are written for Linux; on Windows type `.\easypdm-companion.exe` 
 ```
 
 with your server's address. Your browser opens EasyPDM and asks whether to let the companion sign
-in, showing a code — the same one the terminal shows. Click **Allow**.
+in, showing a code — the same one the terminal shows — and the address of the computer that
+asked (in red when it is not this one). Click **Allow**.
 
 ![EasyPDM in the browser asking whether to let a program sign in](images/device-login.png)
 

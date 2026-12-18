@@ -17,5 +17,7 @@
 Requests are files: every action leaves `<id>.request.json` in the outbox and, once handled,
 `<id>.result.json` beside it with what happened.
 
-Not there yet: SolidCraft has no drawing workspace, so there is no title block or drawing PDF for
-it.
+Drawings (SolidCraft 0.66 or later): the companion writes the EasyPDM templates into
+`Documents/EasyPDM/SolidCraft` when it starts. If they are missing, run
+`easypdm-companion templates`; it says so when the SolidCraft it finds is older than 0.66. See
+[Drawings](Drawings).
