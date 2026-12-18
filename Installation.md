@@ -2,7 +2,7 @@
 
 ## What you need
 
-- **SolidCraft 0.43** or later (0.42 cannot give a plugin the file access Upload needs).
+- **SolidCraft 0.60** or later (tested on 0.60.1 and 0.66.0); drawings need 0.66.
 - An **EasyPDM 0.9** server, and your login to it in the browser.
 - From the [latest EasyPDM for SolidCraft release](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases/latest):
   `EasyPDM_SolidCraft_Companion_win-x64_vX.zip` (Windows) or
