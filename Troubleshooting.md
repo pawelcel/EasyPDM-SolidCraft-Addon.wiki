@@ -9,7 +9,7 @@
 | *Preview: … permission denied* in a command's dialog | Only with a plugin before 26.12.18, which had a **Preview** box: SolidCraft previews a command with its **Preview** box ticked; a preview runs without the plugin's folder and command-group grants, so this is expected. **Run** works; untick **Preview** to hide the message. |
 | The companion says *… master is not installed* or *SolidCraft could not read … .sc* | A companion older than 0.9.2 ran the SolidCraft Flatpak's default branch. Update the companion; it now uses the installed branch, or `solidcraft-cli` on PATH, and prints which one. |
 | Can't find the commands | In current SolidCraft they are buttons on the **Model** ribbon, in the **Plugins** group at its right end, not a Plugins menu. |
-| Run works, but nothing happens in the browser | The companion is not running: start `./easypdm-companion watch` ([Installation](Installation), step 5). |
+| Run works, but nothing happens in the browser | The companion is not running: no EasyPDM icon in the system tray. Start `./easypdm-companion` ([Installation](Installation), step 5). |
 | The companion says *Not logged in* | [Installation](Installation), step 2 again. |
 | A download is saved but does not open | [Installation](Installation), step 6. |
 | *this design belongs to an item that is not on http://…* | The design was uploaded to another EasyPDM server, or its item was deleted there. `easypdm-companion status` says which server the companion is signed in to. |

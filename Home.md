@@ -17,7 +17,7 @@ picking items. Without the companion running, the menu entries do nothing visibl
 
 ## Pages
 
-1. [Installation](Installation): unpack the companion, sign it in, install the plugin, autostart
+1. [Installation](Installation): unpack the companion, sign it in, install the plugin, the icon in the system tray at login
 2. [Upload and Download](Upload-and-Download): the first upload, assemblies, new revisions, downloads
 3. [Drawings](Drawings): EasyPDM's title block on SolidCraft drawings, filled in from the item, and the drawing PDF
 4. [Troubleshooting](Troubleshooting): when a menu entry seems to do nothing

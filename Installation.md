@@ -65,16 +65,21 @@ Installed, it shows under Preferences → Plugins:
 ./easypdm-companion autostart
 ```
 
-From now on it starts in the background whenever you log in to your computer, and tells you how
-each upload or download went in a desktop notification. Start it now without logging out:
+From now on its icon sits in the system tray whenever you log in to your computer, and it tells
+you how each upload or download went in a desktop notification. Start it now without logging out
+by double-clicking the program, or:
 
 ```
-./easypdm-companion watch
+./easypdm-companion
 ```
 
-(`watch` in a terminal shows what it does, line by line — handy the first time. With autostart it
-runs as `watch --background` and writes to `companion.log`: `%LOCALAPPDATA%\EasyPDM` on Windows,
-`~/.local/state/EasyPDM` on Linux. `autostart --off` removes it.)
+The icon's menu shows what the companion is doing and how the last request ended, and has
+**Download**, **Folder…**, **Log in…** / **Log out**, **Start with the computer** (autostart on
+or off), **Show the log** and **Quit**. The log is `companion.log` in `%LOCALAPPDATA%\EasyPDM` on
+Windows, `~/.local/state/EasyPDM` on Linux.
+
+(`./easypdm-companion watch` in a terminal does the same work and shows it line by line — handy
+the first time. Only one of them serves the outbox at a time: quit the icon first.)
 
 ### 6. Let downloads open in SolidCraft
 
