@@ -78,6 +78,8 @@ The icon's menu shows what the companion is doing and how the last request ended
 or off), **Show the log** and **Quit**. The log is `companion.log` in `%LOCALAPPDATA%\EasyPDM` on
 Windows, `~/.local/state/EasyPDM` on Linux.
 
+![The EasyPDM companion's menu in the system tray: status, last result, Download, Folder, Log out, Start with the computer, Show the log, Quit](images/companion-tray-menu.png)
+
 (`./easypdm-companion watch` in a terminal does the same work and shows it line by line — handy
 the first time. Only one of them serves the outbox at a time: quit the icon first.)
 
