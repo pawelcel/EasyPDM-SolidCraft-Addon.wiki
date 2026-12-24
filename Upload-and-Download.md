@@ -11,7 +11,9 @@ revision show EasyPDM's record name and revision; the next Upload goes straight 
 - **Upload** — the design goes up as `<record name>.<revision>.sc`, with a STEP, a preview (its
   background cut out, as FreeCAD's previews are), a light 3D model that EasyPDM 26.12.1 and later
   turn in the browser ([Turning the model in 3D](https://github.com/pawelcel/EasyPDM/wiki/Using-EasyPDM#turning-the-model-in-3d))
-  and the mass. A design that links other designs (Insert Design) is an assembly: each linked design
+  and the mass. From version 26.12.24 the material goes too: the **Material** design property, or,
+  when it is empty, the material of the bodies if they all have the same one. The bodies' material
+  only fills an empty field in EasyPDM. A design that links other designs (Insert Design) is an assembly: each linked design
   goes up first as an item of its own, then the assembly with SolidCraft's quantities as its BOM.
   A released item gets a new revision only with a comment (the **Comment** field of the Upload
   form).
